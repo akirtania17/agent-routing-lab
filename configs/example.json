@@ -1,0 +1,8 @@
+{
+  "seeds": 4,
+  "horizon": 1500,
+  "description_noise": 0.18,
+  "fleet": {"type": "matched"},
+  "experiment": {"type": "frontier", "sweep_engine": "amalgam-engine", "sweep_baseline": "llm-orchestrator"},
+  "env": {"drift": {"enabled": true, "every": 500, "sigma": 0.1}}
+}
